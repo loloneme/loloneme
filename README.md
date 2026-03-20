@@ -1,4 +1,10 @@
-## Hi there 👋
+## Привет! Я **Анастасия**
+
+#### Golang-разработчик, ориентированный на backend и построение надежных сервисов. Интересуюсь высоконагруженными системами, продуманной архитектурой и инженерной культурой разработки.
+Имею практический опыт разработки сервисов на Go: работала с REST API и gRPC, микросервисной архитектурой, проектировала API с использованием OpenAPI 3, реализовывала аутентификацию, взаимодействие с базами данных и внешними сервисами. Понимаю принципы event-driven архитектуры, идемпотентности, дедупликации, at-least-once delivery, работала с Redis и PostgreSQL. Реализовывала JWT-аутентификацию в проектах
+
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=loloneme&show_icons=true&locale=en&layout=compact" alt="loloneme" /></p>
+
 
 <!--
 **loloneme/loloneme** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
